@@ -18,7 +18,7 @@ Deterministic evaluation, trace diffing, and CI regression gating for LLM pipeli
 ```sh
 git clone https://github.com/saon3r/traceval.git
 cd traceval
-pip install --no-build-isolation --no-deps -e .
+pip install -e .
 
 traceval demo
 ```
