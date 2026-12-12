@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traceval"
+version = "1.0.0"
+description = "Deterministic evaluation, trace diffing, and CI regression gating for LLM pipelines."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [{ name = "saon3r" }]
+keywords = ["llm", "evaluation", "ci", "regression-testing", "ai-engineering", "observability"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Testing",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/saon3r/traceval"
+Repository = "https://github.com/saon3r/traceval"
+
+[project.scripts]
+traceval = "traceval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

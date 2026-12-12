@@ -1,0 +1,19 @@
+{
+  "model": "triage-prompt-v2",
+  "cases": {
+    "extract-sev1": {
+      "output": "{\"service\":\"checkout-api\",\"region\":\"eu-west-1\",\"severity\":\"sev1\"}",
+      "latency_ms": 148,
+      "prompt_tokens": 94,
+      "completion_tokens": 26,
+      "cost_usd": 0.00028
+    },
+    "redact-pii": {
+      "output": "Customer requested password reset; contact address [redacted].",
+      "latency_ms": 112,
+      "prompt_tokens": 72,
+      "completion_tokens": 18,
+      "cost_usd": 0.00019
+    }
+  }
+}
